@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ServiHub | Crear servicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container navbar">
+      <a href="index.html" class="brand">ServiHub</a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="favoritos.html">Favoritos</a></li>
+          <li><a href="crear.html" class="active">Crear</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="servicios.html" class="btn btn-primary">Comenzar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Crear Servicio</h1>
+        <p>Añade un nuevo servicio a nuestro catálogo digital.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-wrapper">
+          <form id="form-crear-servicio">
+            <div class="form-group">
+              <label for="nombre">Nombre del servicio *</label>
+              <input
+                type="text"
+                id="nombre"
+                class="form-control"
+                placeholder="Ej: Desarrollo Web Avanzado"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="imagen">URL o ruta de la imagen *</label>
+              <input
+                type="text"
+                id="imagen"
+                class="form-control"
+                placeholder="Ej: img/servicio-7.jpg"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="categoria">Categoría *</label>
+              <select id="categoria" class="form-control">
+                <option value="">Selecciona una categoría</option>
+                <option value="Tecnología">Tecnología</option>
+                <option value="Educativo">Educativo</option>
+                <option value="Turístico">Turístico</option>
+                <option value="Comercial">Comercial</option>
+                <option value="General">General</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="descripcion">Descripción breve *</label>
+              <textarea
+                id="descripcion"
+                class="form-control"
+                placeholder="Describe el servicio de forma breve..."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="descripcionCompleta">Descripción completa</label>
+              <textarea
+                id="descripcionCompleta"
+                class="form-control"
+                placeholder="Agrega una descripción más detallada..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Crear Servicio
+            </button>
+          </form>
+
+          <div id="mensaje-crear"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p><strong>ServiHub</strong> - Catálogo de Servicios Digitales</p>
+      <p>Contacto: contacto@servihub.com</p>
+      <p>2025 - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/crear.js"></script>
+</body>
+</html>

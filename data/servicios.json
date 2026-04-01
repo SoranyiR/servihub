@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Diseño de Apps",
+    "descripcion": "Aplicaciones móviles intuitivas y atractivas que tus usuarios amarán usar todos los días.",
+    "descripcionCompleta": "Diseñamos y desarrollamos aplicaciones móviles nativas e híbridas para iOS y Android. Combinamos diseño UX/UI excepcional con funcionalidad robusta. El servicio incluye investigación de usuarios, wireframes, prototipado interactivo, desarrollo completo, testing y publicación.",
+    "imagen": "img/servicio-1.jpg",
+    "categoria": "Tecnología",
+    "destacado": true
+  },
+  {
+    "id": 2,
+    "nombre": "Desarrollo Web",
+    "descripcion": "Creamos sitios web modernos, rápidos y adaptables para empresas y emprendimientos.",
+    "descripcionCompleta": "Desarrollamos landing pages, sitios corporativos y plataformas web con enfoque responsive, accesibilidad, rendimiento y experiencia de usuario.",
+    "imagen": "img/servicio-2.jpg",
+    "categoria": "Tecnología",
+    "destacado": true
+  },
+  {
+    "id": 3,
+    "nombre": "Marketing Digital",
+    "descripcion": "Impulsa tu marca con estrategias enfocadas en visibilidad y conversión.",
+    "descripcionCompleta": "Creamos campañas de marketing digital orientadas al posicionamiento, crecimiento de audiencia, generación de leads y mejora de ventas.",
+    "imagen": "img/servicio-3.jpg",
+    "categoria": "Comercial",
+    "destacado": false
+  },
+  {
+    "id": 4,
+    "nombre": "Capacitación Tecnológica",
+    "descripcion": "Programas de formación práctica para estudiantes, empresas y equipos de trabajo.",
+    "descripcionCompleta": "Ofrecemos cursos, talleres y mentorías en herramientas digitales, desarrollo web, productividad y transformación tecnológica.",
+    "imagen": "img/servicio-4.jpg",
+    "categoria": "Educativo",
+    "destacado": false
+  },
+  {
+    "id": 5,
+    "nombre": "Experiencias Turísticas",
+    "descripcion": "Descubre experiencias organizadas con enfoque cultural y tecnológico.",
+    "descripcionCompleta": "Conectamos a los usuarios con rutas culturales, experiencias guiadas, actividades inmersivas y recorridos con información clara y visual.",
+    "imagen": "img/servicio-5.jpg",
+    "categoria": "Turístico",
+    "destacado": false
+  },
+  {
+    "id": 6,
+    "nombre": "Consultoría Comercial",
+    "descripcion": "Mejora procesos y fortalece tu propuesta de valor con asesoría especializada.",
+    "descripcionCompleta": "Brindamos acompañamiento estratégico para ventas, experiencia del cliente, optimización de procesos y análisis comercial.",
+    "imagen": "img/servicio-6.jpg",
+    "categoria": "Comercial",
+    "destacado": false
+  }
+]
